@@ -1,0 +1,7 @@
+{"timestamp":"00:00:05.110","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:01:43.751","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:01:50.293","source":"Server","level":"ERROR","message":"⨯ Error: DATABASE_URL is required"}
+{"timestamp":"00:01:50.307","source":"Server","level":"ERROR","message":"⨯ Error: DATABASE_URL is required"}
+{"timestamp":"00:01:54.465","source":"Browser","level":"ERROR","message":"uncaughtError: Error: DATABASE_URL is required"}
+{"timestamp":"00:01:54.496","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: DATABASE_URL is required\\u001b[39m\\n\\u001b[31m    at <unknown> (file://C:\\\\Users\\\\USER\\\\Downloads\\\\navigator-ai-web-application (1)\\\\.next\\\\dev\\\\server\\\\chunks\\\\ssr\\\\[root-of-the-server]__0clutk-._.js:66:11)\\u001b[39m\""}
+{"timestamp":"00:01:54.497","source":"Browser","level":"ERROR","message":"\u001b[31mUncaught Error: DATABASE_URL is required\u001b[39m\n\u001b[31m    at <unknown> (file://C:\\Users\\USER\\Downloads\\navigator-ai-web-application (1)\\.next\\dev\\server\\chunks\\ssr\\[root-of-the-server]__0clutk-._.js:66:11)\u001b[39m"}
